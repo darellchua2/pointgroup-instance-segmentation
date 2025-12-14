@@ -1,0 +1,33 @@
+# Default configuration for PointGroup training
+
+# Model parameters
+input_channels: 6
+num_classes: 20
+feature_channels: 256
+
+# Training parameters
+batch_size: 8
+num_epochs: 100
+learning_rate: 0.001
+weight_decay: 0.0001
+lr_step_size: 30
+lr_gamma: 0.7
+
+# Loss weights
+semantic_weight: 1.0
+center_weight: 1.0
+offset_weight: 1.0
+
+# Post-processing parameters
+cluster_radius: 0.05
+min_cluster_size: 10
+confidence_threshold: 0.1
+
+# Data parameters
+num_points: 8192
+data_root: ./data/scannet
+
+# Paths
+checkpoint_dir: ./checkpoints
+log_dir: ./logs
+save_interval: 10
